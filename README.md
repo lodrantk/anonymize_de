@@ -4,14 +4,9 @@ A three-stage pipeline for extracting, reviewing, and replacing named entities i
 
 Suitable for naturalistic text and spoken-language transcripts. The automated NER often yields false positives — making it a useful starting point, but one that requires manual review.
 
-The example data was generated via Anthropic‘s Sonnet.
----
-
 ```
 data/original/*.xlsx  →  extract_entities.py  →  review_server.py  →  anonymize.py  →  data/anonymized/*.xlsx
 ```
-
----
 
 ## Setup
 
