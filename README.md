@@ -24,11 +24,6 @@ Reads each transcript, splits it into windows of 20 rows, and asks the LLM to ex
 
 ## Stage 2 — review_server.py
 
-```bash
-python anonymize/review_server.py        # http://localhost:5050
-python anonymize/review_server.py 8080   # custom port
-```
-
 A local web UI for correcting the LLM output. Entities are highlighted inline in the transcript. You can remove false positives, move entities between categories, and add missed ones by selecting text. Reviewed files are saved to `entity_registies/reviewed` and take priority in stage 3.
 
 ## Stage 3 — anonymize.py
