@@ -1,0 +1,27 @@
+{
+  "NAMES": [
+    "Lena",
+    "Millie",
+    "Theresianum",
+    "Daniel"
+  ],
+  "PLACES": [
+    "Wien",
+    "Borabergasse",
+    "Theresianum",
+    "AKH",
+    "Donaustadt"
+  ],
+  "SCHOOLS": [],
+  "HOSPITALS": [
+    "AKH",
+    "Theresianum",
+    "Caritas"
+  ],
+  "ORGANIZATIONS": [
+    "Caritas",
+    "Sportclub Donaustadt",
+    "AKH",
+    "Theresianum"
+  ]
+}

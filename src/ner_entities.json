@@ -1,0 +1,32 @@
+{
+  "NAMES": {
+    "description": "SPECIFIC first or last NAMES of people or animals",
+    "examples_yes": "Simon, Peter, Phillip, Anouk, Lucia, Heidi, Maya, Müller, Kowalski, Schmidt, Meier, Huber",
+    "examples_no": "pronouns (er, sie, ich), relationship words (Mutter, Freund, Schwester), roles (Therapeutin, Kollege, Interviewer, Patient), titles (Dr., Herr, Frau)",
+    "example_output": "[\"Anna\"]"
+  },
+  "PLACES": {
+    "description": "SPECIFIC NAMED LOCATIONS, including cities, countries, streets, stations, neighbourhoods and other landmarks",
+    "examples_yes": "Wien, Berlin, Graz, Salzburg, Amerika, Deutschland, Hochgasse, Feldstrasse, Baumgasse, Westbahnhof, Floridsdorf",
+    "examples_no": "Stadt, Zuhause, hier, dort, Gegend, Region",
+    "example_output": "[\"der Schweiz\", \"Hochgasse\"]"
+  },
+  "SCHOOLS": {
+    "description": "SPECIFIC NAMED EDUCATIONAL INSTITUTIONS, including primary schools, secondary schools, universities, and vocational schools",
+    "examples_yes": "Wiedner Gymnasium, BRG 4 Waltergasse, HTL Donaustadt, Theresianum, Sigmund Freud Gymnasium",
+    "examples_no": "Schule, Volksschule, Gymnasium, Hauptschule, Kindergarten, Klasse, die sechste Klasse, HTL, HAK, BRG (without a specific location or name)",
+    "example_output": "[]"
+  },
+  "HOSPITALS": {
+    "description": "SPECIFIC NAMED MEDICAL INSTITUTIONS, including hospitals, clinics, and specialized medical centers",
+    "examples_yes": "AKH, St. Anna Kinderspital, Otto-Wagner-Spital, Privatklinik Graz Ragnitz",
+    "examples_no": "Krankenhaus, Klinik, Arzt, Ambulanz (without a specific name attached)",
+    "example_output": "[]"
+  },
+  "ORGANIZATIONS": {
+    "description": "SPECIFIC NAMED ORGANIZATIONS, including companies, clubs, associations, NGOs, and government institutions",
+    "examples_yes": "FK Austria Wien, Sportclub Donaustadt, Caritas, Rotes Kreuz, Billa, Spar, ÖAMTC, ÖBB, Merkur, McDonald's",
+    "examples_no": "Verein, Klub, Mannschaft, Firma, Organisation (without a specific name attached)",
+    "example_output": "[\"Caritas\"]"
+  }
+}

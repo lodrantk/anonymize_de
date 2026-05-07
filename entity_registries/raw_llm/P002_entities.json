@@ -1,0 +1,32 @@
+{
+  "NAMES": [
+    "Mohamed",
+    "Jonas",
+    "Joseph-Linz",
+    "Anna"
+  ],
+  "PLACES": [
+    "Österreich",
+    "Syrien",
+    "Deutschland",
+    "Berlin",
+    "Wien",
+    "München",
+    "Graz",
+    "Ottakring"
+  ],
+  "SCHOOLS": [
+    "Joseph-Linz-Schule",
+    "Grafische"
+  ],
+  "HOSPITALS": [
+    "St. Anna Kinderspital",
+    "Joseph-Linz-Schule"
+  ],
+  "ORGANIZATIONS": [
+    "Joseph-Linz-Schule",
+    "Grafische",
+    "St. Anna Kinderspital",
+    "Sportclub Ottakring"
+  ]
+}

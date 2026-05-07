@@ -1,0 +1,11 @@
+From the German text below extract all {description}.
+Return a JSON array of strings, no other text or explanation. Return an empty array if none are found: [].
+
+Examples of what to include: {examples_yes}
+Examples of what to exclude: {examples_no}
+
+Example: 
+Input: "Ich bin Anna, ich komme aus der Schweiz, arbeite bei der Caritas und lebe in der Hochgasse."
+Output: {example_output}
+
+Text to analyze:
