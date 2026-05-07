@@ -1,8 +1,8 @@
-# German Interview Pseudonymization Pipeline
+# German Interview Pseudonymization / Named Entity Recognition (NER) Pipeline
 
 A three-stage pipeline for extracting, reviewing, and replacing named entities in German text with [Ollama](https://ollama.com) running locally with `llama3.1`.
 
-Suitable for naturalistic text and spoken-language transcripts. The automated NER often yields false positives — making it a useful starting point, but one that requires manual review. Easily adaptable to other information extraction tasks by adjusting the prompts.
+Suitable for naturalistic text and spoken-language transcripts. The automated NER often yields false positives — making it a useful starting point, but one that requires manual review.
 
 The example data was generated via Anthropic‘s Sonnet.
 ---
